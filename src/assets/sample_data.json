@@ -1,0 +1,119 @@
+{
+    "chapter_summary": "This chapter explores the concept of real numbers, focusing on the Fundamental Theorem of Arithmetic, which states that every composite number can be uniquely expressed as a product of prime factors. It also discusses irrational numbers, which cannot be represented as fractions, and provides examples such as √2, √3, and √5. The chapter highlights the relationship between HCF and LCM, demonstrating how to calculate them using prime factorization. Additionally, it emphasizes the properties of prime numbers and their significance in determining divisibility. Overall, the chapter integrates these concepts to enhance understanding of number theory and its applications.",
+    "topics": [
+        {
+            "topic": "Real Numbers",
+            "main_points": {
+                "exp1": [
+                    "Every composite number can be expressed as a product of primes uniquely.",
+                    "Applications include finding HCF and LCM using prime factorization.",
+                    "Example: 32760 can be expressed as 2^3 × 3^2 × 5 × 7 × 13.",
+                    "The factorization is unique except for the order of the prime factors.",
+                    "The theorem is crucial for understanding integers and their properties."
+                ],
+                "exp2": [
+                    "Real numbers include both rational and irrational numbers.",
+                    "They can be represented on the number line.",
+                    "Operations like addition, subtraction, multiplication, and division are defined on real numbers.",
+                    "Real numbers follow properties such as closure, associativity, and commutativity.",
+                    "They form the foundation for advanced mathematical concepts."
+                ]
+            }
+        },
+        {
+            "topic": "Fundamental Theorem Of Arithmetic",
+            "main_points": {
+                "exp1": [
+                    "Every composite number has a unique prime factorization.",
+                    "This factorization helps in simplifying numerical problems.",
+                    "Prime factorization is used to compute HCF and LCM efficiently.",
+                    "The order of primes does not affect the uniqueness of factorization.",
+                    "The theorem applies only to natural numbers greater than 1."
+                ],
+                "exp2": [
+                    "The theorem ensures consistency in number decomposition.",
+                    "It forms the basis of many proofs in number theory.",
+                    "Without this theorem, HCF and LCM calculations would be ambiguous.",
+                    "It highlights the importance of prime numbers.",
+                    "This theorem is fundamental in understanding divisibility rules."
+                ]
+            }
+        },
+        {
+            "topic": "Irrational Numbers",
+            "main_points": {
+                "exp1": [
+                    "Irrational numbers cannot be written in the form p/q.",
+                    "Their decimal expansion is non-terminating and non-repeating.",
+                    "Examples include √2, √3, and π.",
+                    "They cannot be exactly represented on paper as decimals.",
+                    "They occupy positions between rational numbers on the number line."
+                ],
+                "exp2": [
+                    "Proof by contradiction is commonly used to prove irrationality.",
+                    "The sum of a rational and an irrational number is irrational.",
+                    "The product of a non-zero rational and an irrational number is irrational.",
+                    "Irrational numbers are essential in geometry and algebra.",
+                    "They help explain lengths that cannot be measured exactly."
+                ]
+            }
+        },
+        {
+            "topic": "Applications Of HCF And LCM",
+            "main_points": {
+                "exp1": [
+                    "HCF is used to divide items into maximum equal groups.",
+                    "LCM is used to find the earliest time events coincide.",
+                    "Example: HCF(6, 20) = 2 and LCM(6, 20) = 60.",
+                    "Prime factorization simplifies these calculations.",
+                    "These concepts are widely used in daily life problems."
+                ],
+                "exp2": [
+                    "HCF is the product of the smallest powers of common primes.",
+                    "LCM is the product of the highest powers of all primes involved.",
+                    "They are useful in solving word problems.",
+                    "Applications include scheduling and packaging problems.",
+                    "They help in simplifying fractions."
+                ]
+            }
+        },
+        {
+            "topic": "Properties Of Prime Numbers",
+            "main_points": {
+                "exp1": [
+                    "A prime number has exactly two distinct factors.",
+                    "2 is the only even prime number.",
+                    "Every number greater than 1 is either prime or composite.",
+                    "Prime numbers are building blocks of natural numbers.",
+                    "They play a key role in factorization."
+                ],
+                "exp2": [
+                    "If p is prime and p divides a², then p divides a.",
+                    "Prime numbers help determine divisibility rules.",
+                    "They are used in cryptography and security.",
+                    "There are infinitely many prime numbers.",
+                    "Prime gaps increase as numbers grow larger."
+                ]
+            }
+        },
+        {
+            "topic": "Hcf And Lcm Relationships",
+            "main_points": {
+                "exp1": [
+                    "For two numbers, HCF × LCM = product of the numbers.",
+                    "This relationship simplifies numerical calculations.",
+                    "It does not always hold for more than two numbers.",
+                    "Understanding this relation reduces computation effort.",
+                    "It is derived using prime factorization."
+                ],
+                "exp2": [
+                    "For three numbers, HCF × LCM ≠ product of the numbers.",
+                    "HCF and LCM can still be calculated using prime factors.",
+                    "These relationships help verify answers.",
+                    "They are important in competitive exams.",
+                    "They strengthen conceptual clarity in number theory."
+                ]
+            }
+        }
+    ]
+}
