@@ -2,13 +2,19 @@ import React, { useState } from 'react'
 
 function TopicCard({ topic }) {
   const [openAccordion, setOpenAccordion] = useState(1)
+  const [explanationOpenAccordion, setExplanationOpenAccordion] = useState(true)
   const [currentSlide, setCurrentSlide] = useState(0)
 
   // Get all main points arrays
-  const mainPointsArrays = topic.main_points ? Object.values(topic.main_points) : []
+  const mainPointsArrays = [topic.content_summary , topic.simplified_content]
+
 
   const toggleAccordion = (index) => {
     setOpenAccordion(openAccordion === index ? null : index)
+  }
+
+  const explanationToggleAccordion = (index) => {
+    setExplanationOpenAccordion(!explanationOpenAccordion)
   }
 
   const nextSlide = () => {
@@ -23,26 +29,28 @@ function TopicCard({ topic }) {
     <div className="w-[70%] mx-auto p-6">
       {/* Topic Header */}
       <h1 className="text-4xl font-serif text-center text-gray-900 mb-6">
-        {topic.topic}
+        {topic.topic_name}
       </h1>
 
       {/* Main Container with gray background */}
       <div className="bg-gray-300 rounded-3xl p-8 shadow-lg">
-        
-        {/* Explanation Section */}
-        <div className="mb-6">
-          <h2 className="text-3xl font-serif text-gray-900 mb-4">
+
+                {/* Explanation Section */}
+                <div className="mb-6">
+          {/* <h2 className="text-3xl font-serif text-gray-900 mb-4">
             Explanation
-          </h2>
+          </h2> */}
           
           {/* Pink Explanation Box - Toggleable */}
           <div className="bg-rose-300 rounded-3xl p-6 mb-6">
             <button
-              onClick={() => toggleAccordion(1)}
+              onClick={() => explanationToggleAccordion(explanationOpenAccordion)}
               className="w-full text-left"
             >
               <div className="text-gray-900 leading-relaxed">
-                {openAccordion === 1 && (
+                {
+                explanationOpenAccordion  && 
+                (
                   <div className="space-y-4">
                     {/* Carousel Navigation */}
                     <div className="flex justify-between items-center mb-2">
@@ -96,7 +104,7 @@ function TopicCard({ topic }) {
                     )}
                   </div>
                 )}
-                {openAccordion !== 1 && (
+                {!explanationOpenAccordion && (
                   <p className="text-gray-800">Click to view explanation...</p>
                 )}
               </div>
@@ -118,6 +126,7 @@ function TopicCard({ topic }) {
             <div className="bg-rose-200 rounded-2xl p-4 mb-4">
               <p className="text-gray-900">
                 Click to simplify this topic for better understanding
+                {topic.id}
               </p>
             </div>
           )}
