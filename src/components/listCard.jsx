@@ -1,7 +1,9 @@
 import React from 'react'
 import TopicCard from './topicCard'
+import ChatComponent from './chatComponent'
 
-function ListCard({ topics }) {
+function ListCard({ topics , chapter ,chapter_name }) {
+
   if (!topics || topics.length === 0) {
     return (
       <div className="flex items-center justify-center min-h-[400px]">
@@ -19,9 +21,9 @@ function ListCard({ topics }) {
   return (
     <div className="w-full">
       {/* Header */}
-      <div className="mb-6">
+      <div className="mb-12">
         <h1 className="text-3xl font-bold text-gray-800 mb-2">
-          Chapter Topics
+          Chapter : {chapter_name}
         </h1>
         <p className="text-gray-600">
           Explore {topics.length} {topics.length === 1 ? 'topic' : 'topics'} in this chapter
@@ -35,7 +37,7 @@ function ListCard({ topics }) {
             key={index}
             className="transform transition-all duration-300 hover:scale-[1.02]"
           >
-            <TopicCard topic={topic} />
+            <TopicCard topic={topic} chapter = {chapter} />
           </div>
         ))}
       </div>
