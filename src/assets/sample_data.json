@@ -1,119 +1,84 @@
 {
-    "chapter_summary": "This chapter explores the concept of real numbers, focusing on the Fundamental Theorem of Arithmetic, which states that every composite number can be uniquely expressed as a product of prime factors. It also discusses irrational numbers, which cannot be represented as fractions, and provides examples such as √2, √3, and √5. The chapter highlights the relationship between HCF and LCM, demonstrating how to calculate them using prime factorization. Additionally, it emphasizes the properties of prime numbers and their significance in determining divisibility. Overall, the chapter integrates these concepts to enhance understanding of number theory and its applications.",
-    "topics": [
-        {
-            "topic": "Real Numbers",
-            "main_points": {
-                "exp1": [
-                    "Every composite number can be expressed as a product of primes uniquely.",
-                    "Applications include finding HCF and LCM using prime factorization.",
-                    "Example: 32760 can be expressed as 2^3 × 3^2 × 5 × 7 × 13.",
-                    "The factorization is unique except for the order of the prime factors.",
-                    "The theorem is crucial for understanding integers and their properties."
-                ],
-                "exp2": [
+    "chapter": {
+        "id": "bde8cfb8-732d-42c4-af0d-e88b79985fe8",
+        "chapter_name": "Real Numbers",
+        "chapter_number": null,
+        "standard": 10,
+        "subject": "Maths",
+        "topics": [
+            {
+                "id": "3090b813-c775-4b9d-ab21-fc73c57ef797",
+                "topic_name": "Real Numbers",
+                "content_summary": [
+                    "Euclid's division algorithm helps in finding the highest common factor (HCF) of two integers.",
+                    "Irrational numbers cannot be expressed as a fraction of two integers.",
                     "Real numbers include both rational and irrational numbers.",
-                    "They can be represented on the number line.",
-                    "Operations like addition, subtraction, multiplication, and division are defined on real numbers.",
-                    "Real numbers follow properties such as closure, associativity, and commutativity.",
-                    "They form the foundation for advanced mathematical concepts."
-                ]
-            }
-        },
-        {
-            "topic": "Fundamental Theorem Of Arithmetic",
-            "main_points": {
-                "exp1": [
-                    "Every composite number has a unique prime factorization.",
-                    "This factorization helps in simplifying numerical problems.",
-                    "Prime factorization is used to compute HCF and LCM efficiently.",
-                    "The order of primes does not affect the uniqueness of factorization.",
-                    "The theorem applies only to natural numbers greater than 1."
+                    "The Fundamental Theorem of Arithmetic states that every composite number can be expressed as a product of primes uniquely.",
+                    "The decimal expansion of a rational number can be determined by the prime factorization of its denominator.",
+                    "The proof of irrationality for numbers like 2, 3, and 5 is based on the Fundamental Theorem of Arithmetic.",
+                    "Simplified Explanation:",
+                    "Euclid's algorithm is a method for finding the largest number that divides two numbers without leaving a remainder.",
+                    "Irrational numbers are like a pizza that can't be cut into equal slices; you can't write them as a simple fraction.",
+                    "Real numbers are all the numbers on the number line, including fractions and non-repeating decimals.",
+                    "Every composite number can be broken down into prime factors in only one way, ignoring the order of factors.",
+                    "If you know the prime factors of a number, you can figure out how it looks as a decimal.",
+                    "To show that some numbers like 2, 3, and 5 are irrational, we use the idea that they can't be made from simple fractions."
                 ],
-                "exp2": [
-                    "The theorem ensures consistency in number decomposition.",
-                    "It forms the basis of many proofs in number theory.",
-                    "Without this theorem, HCF and LCM calculations would be ambiguous.",
-                    "It highlights the importance of prime numbers.",
-                    "This theorem is fundamental in understanding divisibility rules."
+                "simplified_content": [
+                    "Euclid's algorithm is a method for finding the largest number that divides two numbers without leaving a remainder.\nIrrational numbers are like a pizza that can't be cut into equal slices; you can't write them as a simple fraction.\nReal numbers are all the numbers on the number line, including fractions and non-repeating decimals.\nEvery composite number can be broken down into prime factors in only one way, ignoring the order of factors.\nIf you know the prime factors of a number, you can figure out how it looks as a decimal.\nTo show that some numbers like 2, 3, and 5 are irrational, we use the idea that they can't be made from simple fractions."
                 ]
-            }
-        },
-        {
-            "topic": "Irrational Numbers",
-            "main_points": {
-                "exp1": [
-                    "Irrational numbers cannot be written in the form p/q.",
-                    "Their decimal expansion is non-terminating and non-repeating.",
-                    "Examples include √2, √3, and π.",
-                    "They cannot be exactly represented on paper as decimals.",
-                    "They occupy positions between rational numbers on the number line."
+            },
+            {
+                "id": "d76a14a5-30aa-4121-ad29-1c7e48142c75",
+                "topic_name": "Fundamental Theorem Of Arithmetic",
+                "content_summary": [
+                    "Every composite number can be expressed as a product of primes.",
+                    "Every composite number can be uniquely factorized into prime numbers.",
+                    "It helps in understanding the structure of integers.",
+                    "The factorization of composite numbers into primes is unique.",
+                    "The order of prime factors does not affect the uniqueness of factorization.",
+                    "The prime factorization of a number is unique except for the order of the factors.",
+                    "The theorem has applications in proving the irrationality of certain numbers.",
+                    "The theorem is used to determine the HCF and LCM of numbers.",
+                    "The uniqueness of prime factorization is crucial for various mathematical proofs.",
+                    "Simplified Explanation:",
+                    "Composite numbers can be broken down into prime numbers.",
+                    "Every composite number can be broken down into prime factors in only one way.",
+                    "There is only one way to express a composite number as a product of primes.",
+                    "This unique factorization helps in solving problems related to divisibility."
                 ],
-                "exp2": [
-                    "Proof by contradiction is commonly used to prove irrationality.",
-                    "The sum of a rational and an irrational number is irrational.",
-                    "The product of a non-zero rational and an irrational number is irrational.",
-                    "Irrational numbers are essential in geometry and algebra.",
-                    "They help explain lengths that cannot be measured exactly."
+                "simplified_content": [
+                    "Composite numbers can be broken down into prime numbers.\nEvery composite number can be broken down into prime factors in only one way.\nThere is only one way to express a composite number as a product of primes.\nThis unique factorization helps in solving problems related to divisibility."
                 ]
-            }
-        },
-        {
-            "topic": "Applications Of HCF And LCM",
-            "main_points": {
-                "exp1": [
-                    "HCF is used to divide items into maximum equal groups.",
-                    "LCM is used to find the earliest time events coincide.",
-                    "Example: HCF(6, 20) = 2 and LCM(6, 20) = 60.",
-                    "Prime factorization simplifies these calculations.",
-                    "These concepts are widely used in daily life problems."
+            },
+            {
+                "id": "d53db82f-6b0d-480d-87e5-07346ffcf209",
+                "topic_name": "Properties Of Prime Numbers",
+                "content_summary": [
+                    "If p is a prime number and p divides a², then p also divides a.",
+                    "This property holds for any positive integer a.",
+                    "Simplified Explanation:",
+                    "A prime number that divides the square of a number also divides the number itself."
                 ],
-                "exp2": [
-                    "HCF is the product of the smallest powers of common primes.",
-                    "LCM is the product of the highest powers of all primes involved.",
-                    "They are useful in solving word problems.",
-                    "Applications include scheduling and packaging problems.",
-                    "They help in simplifying fractions."
+                "simplified_content": [
+                    "A prime number that divides the square of a number also divides the number itself."
                 ]
-            }
-        },
-        {
-            "topic": "Properties Of Prime Numbers",
-            "main_points": {
-                "exp1": [
-                    "A prime number has exactly two distinct factors.",
-                    "2 is the only even prime number.",
-                    "Every number greater than 1 is either prime or composite.",
-                    "Prime numbers are building blocks of natural numbers.",
-                    "They play a key role in factorization."
+            },
+            {
+                "id": "86eb0e4a-8401-4efb-b5bc-aefbedd36549",
+                "topic_name": "Hcf And Lcm Relationships",
+                "content_summary": [
+                    "For three numbers p, q, r, LCM can be expressed in terms of HCF.",
+                    "HCF can also be expressed in terms of LCM for three numbers.",
+                    "HCF(p, q, r) × LCM(p, q, r) ≠ p × q × r.",
+                    "Simplified Explanation:",
+                    "The product of HCF and LCM of three numbers is not equal to the product of the numbers.",
+                    "There are formulas to relate HCF and LCM for three numbers."
                 ],
-                "exp2": [
-                    "If p is prime and p divides a², then p divides a.",
-                    "Prime numbers help determine divisibility rules.",
-                    "They are used in cryptography and security.",
-                    "There are infinitely many prime numbers.",
-                    "Prime gaps increase as numbers grow larger."
+                "simplified_content": [
+                    "The product of HCF and LCM of three numbers is not equal to the product of the numbers.\nThere are formulas to relate HCF and LCM for three numbers."
                 ]
             }
-        },
-        {
-            "topic": "Hcf And Lcm Relationships",
-            "main_points": {
-                "exp1": [
-                    "For two numbers, HCF × LCM = product of the numbers.",
-                    "This relationship simplifies numerical calculations.",
-                    "It does not always hold for more than two numbers.",
-                    "Understanding this relation reduces computation effort.",
-                    "It is derived using prime factorization."
-                ],
-                "exp2": [
-                    "For three numbers, HCF × LCM ≠ product of the numbers.",
-                    "HCF and LCM can still be calculated using prime factors.",
-                    "These relationships help verify answers.",
-                    "They are important in competitive exams.",
-                    "They strengthen conceptual clarity in number theory."
-                ]
-            }
-        }
-    ]
+        ]
+    }
 }
